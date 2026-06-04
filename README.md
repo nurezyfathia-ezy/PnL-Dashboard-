@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PnL Dashboard — Angular + D3.js
 
 A production-ready Profit & Loss dashboard built with **Angular 17** (standalone components) and **D3.js v7**, connected to your database via a lightweight **Express** API backend.
@@ -143,3 +144,42 @@ pnl-dashboard/
 - **Add more charts**: Inject `PnLRecord[]` into a new D3 component the same way as `PnlChartComponent`
 - **Export to Excel**: Add a button that calls `window.open('/api/pnl/export?format=xlsx')` on the backend
 - **Real-time**: Replace `forkJoin` with an RxJS `interval` or WebSocket for live streaming
+=======
+# PnL-Dashboard-
+A full-stack enterprise Profit &amp; Loss (PnL) dashboard built with Angular 17, Node.js, and D3.js to aggregate and visualize real-time General Ledger financial data.
+
+ # Full-Stack Enterprise Profit & Loss (PnL) Dashboard
+
+A production-grade, full-stack financial analytics application designed to ingest corporate General Ledger records, execute complex financial aggregations, and render high-performance, interactive PnL statements for corporate decision-making.
+
+This system replaces static, fragmented financial spreadsheets with a centralized, dynamic dashboard driven by a robust relational database backend and an interactive custom data-visualization frontend.
+
+---
+
+##  System Architecture & Data Flow
+
+```text
+  [ Relational SQL DB ]  ──► Contains raw General Ledger transaction records
+           │
+           ▼
+ ┌────────────────────────────────────────────────────────┐
+ │                 NODE.JS / EXPRESS BACKEND              │
+ │  • Aggregation controllers (Revenue, COGS, OpEx)       │
+ │  • Dynamic period-over-period margin calculations      │
+ │  • Secure RESTful API endpoints                        │
+ └─────────────────────────┬──────────────────────────────┘
+                           │
+                           ▼ (JSON Payloads)
+ ┌────────────────────────────────────────────────────────┐
+ │                   ANGULAR 17 FRONTEND                  │
+ │  • Component-driven UI for financial line-items        │
+ │  • Reusable hierarchical data structures               │
+ └─────────────────────────┬──────────────────────────────┘
+                           │
+                           ▼
+ ┌────────────────────────────────────────────────────────┐
+ │                 D3.JS VISUALIZATION LAYER              │
+ │  • Interactive trend lines and margin charts           │
+ │  • Custom, high-performance financial data rendering   │
+ └────────────────────────────────────────────────────────┘
+>>>>>>> 243c3f510bf6d98ec3f69c75123c04c40ae89f34
